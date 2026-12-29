@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Docs: `docs/RELIABILITY.md` states what you can rely on (versioning, contract tests, breaking changes, retry policy, rate limits, webhooks, SLA), gaps included. No code change.
 - Docs: `IrnotiProfile.birthday` also takes the year (`YYYY/MM/DD`, e.g. `1370/06/31`); `MM/DD` still works. No code change.
 
 ## 1.1.0
