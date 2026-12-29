@@ -286,10 +286,10 @@ Irnoti.subscribe("news");
 
 | Question | Today |
 |---|---|
-| Stable API versioning? | One version, `/v1`. No published deprecation policy yet. |
+| Stable API versioning? | `/v1`. Breaking changes get at least 6 months' notice, with `Deprecation` and `Sunset` headers. |
 | Automated API contract tests? | No, not for this SDK. |
-| Are breaking changes managed? | No published notice period yet. Depend on a version tag. |
-| Same retry policy everywhere? | No. Reports are queued and retried; other calls are best effort. |
+| Are breaking changes managed? | Yes: 6 months' notice. Depend on a version tag. |
+| Same retry policy everywhere? | One rule for the server SDKs; mobile SDKs and webhooks have their own. Reports are queued and retried; other calls are best effort. |
 | Rate limits per account, key, IP, service? | By client IP and endpoint. **Not** per app key. |
 | Webhook retry and replay? | Not used by this SDK. |
 | Published SLA / response time? | No. Live status: [irnoti.com/server-status](https://irnoti.com/server-status). |
