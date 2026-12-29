@@ -282,6 +282,20 @@ Irnoti.subscribe("news");
 - Only the public key goes inside the app. The device token (`dt_…`) is stored in the app's private storage. For sensitive apps, set `android:allowBackup="false"`.
 - All communication uses `https` only.
 
+## Reliability and API guarantees
+
+| Question | Today |
+|---|---|
+| Stable API versioning? | One version, `/v1`. No published deprecation policy yet. |
+| Automated API contract tests? | No, not for this SDK. |
+| Are breaking changes managed? | No published notice period yet. Depend on a version tag. |
+| Same retry policy everywhere? | No. Reports are queued and retried; other calls are best effort. |
+| Rate limits per account, key, IP, service? | By client IP and endpoint. **Not** per app key. |
+| Webhook retry and replay? | Not used by this SDK. |
+| Published SLA / response time? | No. Live status: [irnoti.com/server-status](https://irnoti.com/server-status). |
+
+Details: **[docs/RELIABILITY.md](docs/RELIABILITY.md)**.
+
 ## License
 
 The license is determined by the repository owner (see the `LICENSE` file).
